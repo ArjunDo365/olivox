@@ -1173,8 +1173,10 @@ main {
 }
 
 .newDemo {
-  width: 50%;
   align-self: center;
+  @media (min-width: 768px) {
+    width: 50%;
+  }
 }
 
 .jc {
@@ -2743,7 +2745,7 @@ section {
   border: 1px solid rgba(148, 163, 184, 0.4);
   background: rgba(15, 23, 42, 0.8);
   display: inline-flex;
-  align-items: center;  
+  align-items: center;
   font-size: 1rem;
   font-weight: 600;
   gap: 3px;
@@ -2753,24 +2755,41 @@ section {
   inset-inline: 24%;
   inset-block-start: 16%;
   width: 181px;
+  @media screen and (max-width: 768px) {
+    inset-inline: 42%;
+  }
 }
 
 .bt-left-bottom {
   inset-inline: 24%;
   inset-block-start: 88%;
   width: 182px;
+  @media screen and (max-width: 768px) {
+inset-inline: 44%;
+    inset-block-start: 66%;
+    z-index: 3;
+  }
 }
 
 .bt-right-top {
   inset-inline: 75%;
   inset-block-start: 16%;
   width: 193px;
+  @media screen and (max-width: 768px) {
+    inset-inline: 45%;
+    inset-block-start: 40%;
+    z-index: 3;
+  }
 }
 
 .bt-right-bottom {
   inset-inline: 75%;
   inset-block-start: 88%;
   width: 156px;
+
+  @media screen and (max-width: 768px) {
+    inset-inline: 39%;
+  }
 }
 
 /* @media (max-width: 767px) {

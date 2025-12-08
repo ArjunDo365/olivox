@@ -150,10 +150,10 @@ const VoiceDemo = () => {
             <span>demo</span>
           </div>
         </div>
-        <div className="flex items-center gap-10">
+        <div className="flex flex-col md:flex-row items-center gap-10">
           {!submitted ? (
             <form
-              className="feature-card newDemo w-[50%] jc"
+              className="feature-card newDemo w-full md:w-[50%] jc"
               aria-label="Request a demo"
               onSubmit={handleSubmit}
             >
@@ -164,21 +164,21 @@ const VoiceDemo = () => {
                   </h2>
                   <div className="mob">
                     {/* <select
-                    id="countrySelect"
-                    value={selectedCountry.name}
-                    onChange={(e) =>
-                      setSelectedCountry(
-                        countries.find((c) => c.name === e.target.value)
-                      )
-                    }
-                    className="country-select mob-fs"
-                  >
-                    {countries.map((c) => (
-                      <option key={c.code} value={c.name}>
-                        {c.name} ({c.code})
-                      </option>
-                    ))}
-                  </select> */}
+            id="countrySelect"
+            value={selectedCountry.name}
+            onChange={(e) =>
+              setSelectedCountry(
+                countries.find((c) => c.name === e.target.value)
+              )
+            }
+            className="country-select mob-fs"
+          >
+            {countries.map((c) => (
+              <option key={c.code} value={c.name}>
+                {c.name} ({c.code})
+              </option>
+            ))}
+          </select> */}
                     <div className="mob">
                       <span className="countryCode mob-fs">
                         {selectedCountry.code}
@@ -205,12 +205,12 @@ const VoiceDemo = () => {
                   >
                     {loading ? "Submitting..." : "Call Me"}
                   </button>
-                  <p>By submitting, you agree to receive call from Olivox.</p>
+                  <p>By submitting, you agree to receive a call from Olivox.</p>
                 </div>
               </div>
             </form>
           ) : (
-            <div className="submitted-card w-[50%]">
+            <div className="submitted-card w-full md:w-[50%]">
               <h2>
                 You will receive a call from Olivox (+91 8031274959) in a moment
               </h2>
@@ -219,14 +219,15 @@ const VoiceDemo = () => {
               </button>
             </div>
           )}
-          <div>
+          <div className="w-full md:w-[50%]">
             <img
-              className="w-[500px] h-[350px] rounded-lg object-cover"
+              className="w-full h-[350px] rounded-lg object-cover"
               src={cap}
               alt="image about olivox integration capabilities"
             />
           </div>
         </div>
+
         {/* <div className="voice-demo-body">
           <div className="voice-transcript" aria-live="polite">
             <div className="voice-transcript-label">Transcript</div>

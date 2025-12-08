@@ -29,7 +29,7 @@ const Industries = () => {
         </p>
       </div>
       <div
-        className="tabs"
+        className="tabs justify-center"
         role="tablist"
         aria-label="Industries tabs"
         style={{ marginBottom: "0.8rem" }}
@@ -250,7 +250,7 @@ const Industries = () => {
           </p>
         </article>
         <article
-          className={`col-span-2 industry-panel ${active === "ops" ? "is-active" : ""}`}
+          className={`md:col-span-2 industry-panel ${active === "ops" ? "is-active" : ""}`}
           id="panel-ops"
         >
           <div className="bg-blue-500 text-white rounded-full w-14 h-14 flex items-center justify-center">
